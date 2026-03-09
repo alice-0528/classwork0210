@@ -1,0 +1,15 @@
+// .example-spacer {
+//   flex: 1 1 auto;
+// }
+
+
+.example-spacer {
+  flex-grow: 1; //（放大）指撐開剩餘空間
+  flex-shrink: 1; //（縮小）指縮放比例
+  flex-basis: auto; //（基準）分配剩餘空間之前的初始大小。
+}
+
+
+.mat-mdc-radio-button ~ .mat-mdc-radio-button {
+  margin-left: 16px;
+}

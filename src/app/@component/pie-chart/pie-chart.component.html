@@ -1,0 +1,9 @@
+
+
+
+
+<div class="chart-container">
+  @for(chartImg of chartArray; track $index) {
+      <canvas [id]="chartImg.id"></canvas>
+  }
+</div>

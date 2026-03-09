@@ -1,0 +1,40 @@
+<p>ng-class works!</p>
+
+<p class="">傳統class</p>
+
+<button [ngClass]="{'selected': isSelected, 'unselected': !isSelected}" (click)="toggleSelected()">{{isSelected?'歡迎回來':'請登入'}}</button>
+<br/>
+<br/>
+<button [ngClass]="getClassCss()" (click)="toggleSelected()">{{isSelected?'歡迎回來':'請登入'}}</button>
+
+<!-- 靜態Tabs -->
+<mat-tab-group>
+  <mat-tab label="第一欄"> ε=ε=ε=┏(゜ロ゜;)┛ </mat-tab>
+  <mat-tab label="第二欄"> ☆*: .｡. o(≧▽≦)o .｡.:*☆ </mat-tab>
+  <mat-tab label="第三欄"> ╰(*°▽°*)╯ </mat-tab>
+</mat-tab-group>
+
+
+<!-- 動態Tabs -->
+<nav mat-tab-nav-bar [tabPanel]="tabPanel">
+  @for (link of links; track link) {
+    <a mat-tab-link
+      [routerLink]="link.path"
+      routerLinkActive
+      #RLA="routerLinkActive"
+      [active]=RLA.isActive>
+      {{link.label}}
+    </a>
+  }
+
+</nav>
+<mat-tab-nav-panel #tabPanel></mat-tab-nav-panel>
+
+<router-outlet/>
+
+
+<button disabled>不能點</button>
+
+<!-- <button mat-raised-button class="example-action-button" (click)="addLink()">
+  Add link
+</button> -->

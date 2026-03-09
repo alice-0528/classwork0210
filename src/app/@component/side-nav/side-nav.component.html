@@ -1,0 +1,33 @@
+<mat-drawer-container class="example-container" autosize>
+  <mat-drawer #drawer class="example-sidenav" mode="side">
+    <p>Auto-resizing sidenav</p>
+    @if (showFiller) {
+      <p>Lorem, ipsum dolor sit amet consectetur.</p>
+    }
+    <button (click)="showFiller = !showFiller" mat-raised-button>
+      Toggle extra text
+    </button>
+    <br/>
+    <br/>
+    <button  mat-raised-button>
+      Toggle extra text 一
+    </button>
+    <br/>
+    <br/>
+    <button  mat-raised-button>
+      Toggle extra text 二
+    </button>
+    <br/>
+    <br/>
+     <button  mat-raised-button>
+      Toggle extra text 三
+    </button>
+  </mat-drawer>
+
+  <div class="example-sidenav-content">
+    <button type="button" mat-button (click)="drawer.toggle()">
+      Toggle sidenav
+    </button>
+  </div>
+
+</mat-drawer-container>

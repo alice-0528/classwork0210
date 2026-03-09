@@ -1,0 +1,43 @@
+<p>save works!</p>
+
+<mat-toolbar>
+  <button mat-icon-button class="example-icon" aria-label="Example icon-button with menu icon">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span>My App</span>
+  <span class="example-spacer"></span>
+  <button mat-icon-button class="example-icon favorite-icon" aria-label="Example icon-button with heart icon">
+    <mat-icon>favorite</mat-icon>
+  </button>
+  <button mat-icon-button class="example-icon" aria-label="Example icon-button with share icon">
+    <mat-icon>share</mat-icon>
+  </button>
+</mat-toolbar>
+
+<mat-radio-group aria-label="Select an option" [(ngModel)]="radio" (change)="changeBtn($event)">
+  <mat-radio-button value="1">Option 1</mat-radio-button>
+  <mat-radio-button value="2">Option 2</mat-radio-button>
+</mat-radio-group>
+
+<h3>{{radio}}</h3>
+
+<!-- <div>
+<input type="checkbox" [(ngModel)]="check1">多選1
+<input type="checkbox" [(ngModel)]="check2">多選2
+
+<p>選取的值：</p>
+<p>{{check1?'多選一':''}}</p>
+<p>{{check2?'多選二':''}}</p>
+</div> -->
+
+
+@for(option of options; track $index){
+  <input type="checkbox" [(ngModel)]="option.checked" (change)="logSelected()">
+  {{option.label}}
+}
+
+<h3>{{logSelected()}}</h3>
+
+
+<input type="checkbox" checked>選項A
+<!-- 屬性checked:讓checkbox預設選取 -->

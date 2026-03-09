@@ -1,0 +1,14 @@
+.loading {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 235, 205, 0.3);
+  //第4個數值是透明度
+  backdrop-filter: blur(3px);
+}

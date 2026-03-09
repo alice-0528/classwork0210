@@ -1,0 +1,13 @@
+
+<!-- loading$ | async -> 直接監聽Observable  -->
+ <!-- 不需要ngOnInit裡去做訂閱 -->
+@if(loadingService._loading$ | async) {
+  <div class="loading">
+<mat-spinner></mat-spinner>
+</div>
+}
+
+
+<button (click)="onClick()">載入資料</button>
+
+<router-outlet />
